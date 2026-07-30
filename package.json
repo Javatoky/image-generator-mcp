@@ -1,0 +1,37 @@
+{
+  "name": "codex-hatch-pet-image-generator-mcp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "A secure stdio MCP image generator with hatch-pet reference and row-strip support.",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "image-generator-mcp": "dist/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "start": "tsx src/index.ts",
+    "start:dist": "node dist/src/index.js",
+    "dev": "tsx src/index.ts",
+    "smoke:mcp": "node dist/scripts/mcp-smoke.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.0.0",
+    "@modelcontextprotocol/server": "2.0.0",
+    "openai": "7.1.0",
+    "sharp": "0.34.5",
+    "zod": "4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "vitest": "4.0.15"
+  },
+  "packageManager": "pnpm@11.9.0"
+}
